@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="design_2_wrapper_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="design_2_wrapper" />
+            <top_module name="glbl" />
+            <top_module name="vcomponents" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2,450.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="2,565.001 ns"></ZoomEndTime>
+      <Cursor1Time time="2,500.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="162"></NameColumnWidth>
+      <ValueColumnWidth column_width="143"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="19" />
+   <wvobject fp_name="/design_2_wrapper/ABS_FFT" type="array">
+      <obj_property name="ElementShortName">ABS_FFT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ABS_FFT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/Real_signal" type="array">
+      <obj_property name="ElementShortName">Real_signal[15:0]</obj_property>
+      <obj_property name="ObjectShortName">Real_signal[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/TLAST_FFT_block" type="logic">
+      <obj_property name="ElementShortName">TLAST_FFT_block</obj_property>
+      <obj_property name="ObjectShortName">TLAST_FFT_block</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/TLAST_signal" type="logic">
+      <obj_property name="ElementShortName">TLAST_signal</obj_property>
+      <obj_property name="ObjectShortName">TLAST_signal</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/TVALID_FFT" type="logic">
+      <obj_property name="ElementShortName">TVALID_FFT</obj_property>
+      <obj_property name="ObjectShortName">TVALID_FFT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/TLAST_FFT_block" type="logic">
+      <obj_property name="ElementShortName">TLAST_FFT_block</obj_property>
+      <obj_property name="ObjectShortName">TLAST_FFT_block</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/TLAST_signal" type="logic">
+      <obj_property name="ElementShortName">TLAST_signal</obj_property>
+      <obj_property name="ObjectShortName">TLAST_signal</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/TVALID_FFT" type="logic">
+      <obj_property name="ElementShortName">TVALID_FFT</obj_property>
+      <obj_property name="ObjectShortName">TVALID_FFT</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/complex_signal_gener_1_imagery_out" type="array">
+      <obj_property name="ElementShortName">complex_signal_gener_1_imagery_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">complex_signal_gener_1_imagery_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/complex_signal_gener_1_tvalid" type="logic">
+      <obj_property name="ElementShortName">complex_signal_gener_1_tvalid</obj_property>
+      <obj_property name="ObjectShortName">complex_signal_gener_1_tvalid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/mult_gen_0_P" type="array">
+      <obj_property name="ElementShortName">mult_gen_0_P[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mult_gen_0_P[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/mult_gen_1_P" type="array">
+      <obj_property name="ElementShortName">mult_gen_1_P[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mult_gen_1_P[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/sim_clk_gen_0_clk" type="logic">
+      <obj_property name="ElementShortName">sim_clk_gen_0_clk</obj_property>
+      <obj_property name="ObjectShortName">sim_clk_gen_0_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/sim_clk_gen_0_sync_rst" type="logic">
+      <obj_property name="ElementShortName">sim_clk_gen_0_sync_rst</obj_property>
+      <obj_property name="ObjectShortName">sim_clk_gen_0_sync_rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/xfft_0_m_axis_data_tdata" type="array">
+      <obj_property name="ElementShortName">xfft_0_m_axis_data_tdata[31:0]</obj_property>
+      <obj_property name="ObjectShortName">xfft_0_m_axis_data_tdata[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/xlconcat_0_dout" type="array">
+      <obj_property name="ElementShortName">xlconcat_0_dout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">xlconcat_0_dout[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/xlconstant_0_dout" type="array">
+      <obj_property name="ElementShortName">xlconstant_0_dout[0:0]</obj_property>
+      <obj_property name="ObjectShortName">xlconstant_0_dout[0:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/xlslice_0_Dout" type="array">
+      <obj_property name="ElementShortName">xlslice_0_Dout[15:0]</obj_property>
+      <obj_property name="ObjectShortName">xlslice_0_Dout[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/design_2_wrapper/design_2_i/xlslice_1_Dout" type="array">
+      <obj_property name="ElementShortName">xlslice_1_Dout[15:0]</obj_property>
+      <obj_property name="ObjectShortName">xlslice_1_Dout[15:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,95 @@
+
+*** Running vivado
+    with args -log design_2_mult_gen_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_2_mult_gen_0_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 17-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 30 12:42:15 2026
+# Process ID         : 29180
+# Current directory  : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_mult_gen_0_0_synth_1
+# Command line       : vivado.exe -log design_2_mult_gen_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_2_mult_gen_0_0.tcl
+# Log file           : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_mult_gen_0_0_synth_1/design_2_mult_gen_0_0.vds
+# Journal file       : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_mult_gen_0_0_synth_1\vivado.jou
+# Running On         : LAPTOP-CGAC1DSH
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16890 MB
+# Swap memory        : 12265 MB
+# Total Virtual      : 29156 MB
+# Available Virtual  : 8346 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec 30 12:42:15 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_2_mult_gen_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:17 . Memory (MB): peak = 594.789 ; gain = 268.711
+Command: synth_design -top design_2_mult_gen_0_0 -part xc7vx485tffg1157-2L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7vx485t'
+INFO: [Device 21-403] Loading part xc7vx485tffg1157-2L
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 28640
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1680.027 ; gain = 576.254
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_2_mult_gen_0_0' [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:68]
+WARNING: [Synth 8-5640] Port 'zero_detect' is missing in component declaration [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:71]
+WARNING: [Synth 8-5640] Port 'pcasc' is missing in component declaration [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:71]
+WARNING: [Synth 8-5640] Port 'pcasc_ext' is missing in component declaration [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:71]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_MODEL_TYPE bound to: 0 - type: integer 
+	Parameter C_OPTIMIZE_GOAL bound to: 1 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: virtex7 - type: string 
+	Parameter C_HAS_CE bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_A_WIDTH bound to: 16 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_WIDTH bound to: 16 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_OUT_HIGH bound to: 31 - type: integer 
+	Parameter C_OUT_LOW bound to: 0 - type: integer 
+	Parameter C_MULT_TYPE bound to: 0 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_CCM_IMP bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 10000001 - type: string 
+	Parameter C_HAS_ZERO_DETECT bound to: 0 - type: integer 
+	Parameter C_ROUND_OUTPUT bound to: 0 - type: integer 
+	Parameter C_ROUND_PT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'mult_gen_v12_0_25' declared at 'c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ipshared/a82b/hdl/mult_gen_v12_0_rfs.vhd:21527' bound to instance 'U0' of component 'mult_gen_v12_0_25' [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'design_2_mult_gen_0_0' (0#1) [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_mult_gen_0_0/synth/design_2_mult_gen_0_0.vhd:68]
+INFO: [Synth 8-7129] Port CE in module mult_gen_v12_0_25_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module mult_gen_v12_0_25_viv is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:19 ; elapsed = 00:00:25 . Memory (MB): peak = 1835.820 ; gain = 732.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:25 . Memory (MB): peak = 1835.820 ; gain = 732.047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:25 . Memory (MB): peak = 1835.820 ; gain = 732.047
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1835.820 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 416 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds

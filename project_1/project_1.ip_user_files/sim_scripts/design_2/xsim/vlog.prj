@@ -1,0 +1,11 @@
+verilog xil_defaultlib -i "../../../../../../../../../../AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../bd/design_2/ip/design_2_sim_clk_gen_0_0/sim/design_2_sim_clk_gen_0_0.v" \
+"../../../bd/design_2/ip/design_2_peak_detector_0_0/sim/design_2_peak_detector_0_0.v" \
+"../../../bd/design_2/ip/design_2_blk_mem_gen_0_1/sim/design_2_blk_mem_gen_0_1.v" \
+"../../../bd/design_2/ip/design_2_rom_fft_controller_0_0/sim/design_2_rom_fft_controller_0_0.v" \
+"../../../bd/design_2/sim/design_2.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

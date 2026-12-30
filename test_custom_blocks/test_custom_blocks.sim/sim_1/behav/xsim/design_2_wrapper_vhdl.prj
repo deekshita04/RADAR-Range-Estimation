@@ -1,0 +1,10 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../project_1/peak_detector.vhd" \
+"../../../../../slice.vhd" \
+"../../../../../square_mag.vhd" \
+"../../../../fft_controller.vhd" \
+"../../../../test_custom_blocks.ip_user_files/bd/design_2/ip/design_2_xfft_0_0/sim/design_2_xfft_0_0.vhd" \
+
+# Do not sort compile order
+nosort

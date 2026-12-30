@@ -1,0 +1,131 @@
+
+*** Running vivado
+    with args -log design_2_c_addsub_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_2_c_addsub_0_0.tcl
+
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 17-nov-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 30 12:42:15 2026
+# Process ID         : 29572
+# Current directory  : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_c_addsub_0_0_synth_1
+# Command line       : vivado.exe -log design_2_c_addsub_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_2_c_addsub_0_0.tcl
+# Log file           : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_c_addsub_0_0_synth_1/design_2_c_addsub_0_0.vds
+# Journal file       : C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_c_addsub_0_0_synth_1\vivado.jou
+# Running On         : LAPTOP-CGAC1DSH
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 12
+# Host memory        : 16890 MB
+# Swap memory        : 12265 MB
+# Total Virtual      : 29156 MB
+# Available Virtual  : 8346 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Wed Dec 30 12:42:15 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_2_c_addsub_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:17 . Memory (MB): peak = 594.949 ; gain = 267.496
+Command: synth_design -top design_2_c_addsub_0_0 -part xc7vx485tffg1157-2L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7vx485t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7vx485t'
+INFO: [Device 21-403] Loading part xc7vx485tffg1157-2L
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 21964
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 1682.520 ; gain = 577.219
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_2_c_addsub_0_0' [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_c_addsub_0_0/synth/design_2_c_addsub_0_0.vhd:68]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: virtex7 - type: string 
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 32 - type: integer 
+	Parameter C_B_WIDTH bound to: 32 - type: integer 
+	Parameter C_OUT_WIDTH bound to: 32 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_ADD_MODE bound to: 0 - type: integer 
+	Parameter C_B_CONSTANT bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 00000000000000000000000000000000 - type: string 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_CE_OVERRIDES_BYPASS bound to: 1 - type: integer 
+	Parameter C_BYPASS_LOW bound to: 0 - type: integer 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_C_IN bound to: 0 - type: integer 
+	Parameter C_HAS_C_OUT bound to: 0 - type: integer 
+	Parameter C_BORROW_LOW bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 0 - type: integer 
+	Parameter C_HAS_BYPASS bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_addsub_v12_0_22' declared at 'c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ipshared/f2c7/hdl/c_addsub_v12_0_rfs.vhd:7261' bound to instance 'U0' of component 'c_addsub_v12_0_22' [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_c_addsub_0_0/synth/design_2_c_addsub_0_0.vhd:141]
+INFO: [Synth 8-256] done synthesizing module 'design_2_c_addsub_0_0' (0#1) [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_c_addsub_0_0/synth/design_2_c_addsub_0_0.vhd:68]
+INFO: [Synth 8-7129] Port CE in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port AINIT in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port ACLR in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port ASET in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port SINIT in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port SSET in module c_reg_fd_v12_0_12_viv is either unconnected or has no load
+INFO: [Synth 8-7129] Port add in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port c_in in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port ce in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port bypass in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port sclr in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port sset in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port sinit in module c_addsub_v12_0_22_lut6_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port c_in in module c_addsub_v12_0_22_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port b_in in module c_addsub_v12_0_22_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port a_signed in module c_addsub_v12_0_22_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port b_signed in module c_addsub_v12_0_22_legacy is either unconnected or has no load
+INFO: [Synth 8-7129] Port C_IN in module c_addsub_v12_0_22_viv is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1822.223 ; gain = 716.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1822.223 ; gain = 716.922
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:21 . Memory (MB): peak = 1822.223 ; gain = 716.922
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1822.223 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 63 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_c_addsub_0_0/design_2_c_addsub_0_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.gen/sources_1/bd/design_2/ip/design_2_c_addsub_0_0/design_2_c_addsub_0_0_ooc.xdc] for cell 'U0'
+Parsing XDC File [C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_c_addsub_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/Deekshita/Documents/iiith/BTP-1/project_1/project_1.runs/design_2_c_addsub_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1892.145 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 1892.219 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
