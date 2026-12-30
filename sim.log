@@ -1,8 +1,0 @@
-VCD info: dumpfile tb_fft_radix2.vcd opened for output.
-VCD warning: ignoring signals in previously scanned scope tb_fft_radix2.dut.
-VCD warning: ignoring signals in previously scanned scope tb_fft_radix2.dut.bitrev.
-VCD warning: ignoring signals in previously scanned scope tb_fft_radix2.dut.u_bf.
-VCD warning: ignoring signals in previously scanned scope tb_fft_radix2.dut.u_bf.g_scale.
-VCD warning: ignoring signals in previously scanned scope tb_fft_radix2.dut.u_tw.
-t=0: in_re[15:0]=32767 in_im[15:0]=0
-TIMEOUT!
